@@ -566,7 +566,7 @@
           <div class="field"><label for="f-message">Nachricht</label><textarea id="f-message" name="message" required></textarea></div>
           <p class="form-note">Mit dem Absenden öffnet sich Ihr E-Mail-Programm mit der vorbereiteten Nachricht. Hinweise zum Umgang mit Ihren Daten finden Sie in der <a href="#datenschutz" data-nav="datenschutz">Datenschutzerklärung</a>.</p>
           <button type="submit" class="cta-btn solid">Nachricht senden</button>
-          <p class="submitmsg" id="submitMsg">Ihr E-Mail-Programm wurde geöffnet — bitte senden Sie die vorbereitete Nachricht dort ab. Falls sich nichts geöffnet hat, schreiben Sie uns direkt an hallo@invisuell-studio.de.</p>
+          <p class="submitmsg" id="submitMsg">Ihr E-Mail-Programm wurde geöffnet — bitte senden Sie die vorbereitete Nachricht dort ab. Falls sich nichts geöffnet hat, schreiben Sie uns direkt an info@invisuell-kontakt.de.</p>
         </form>
       </div>
 
@@ -577,7 +577,7 @@
         </div>
         <div class="info-block">
           <h3>Kontakt</h3>
-          <p><a href="mailto:hallo@invisuell-studio.de">hallo@invisuell-studio.de</a><br><a href="tel:+494012345678">+49 40 123 456 78</a></p>
+          <p><a href="mailto:info@invisuell-kontakt.de">info@invisuell-kontakt.de</a><br><a href="tel:+494012345678">+49 40 123 456 78</a></p>
         </div>
         <div class="info-block">
           <h3>Erreichbarkeit</h3>
@@ -680,7 +680,7 @@
     </div>
     <div class="foot-col">
       <h4>Kontakt</h4>
-      <a href="mailto:hallo@invisuell-studio.de">hallo@invisuell-studio.de</a>
+      <a href="mailto:info@invisuell-kontakt.de">info@invisuell-kontakt.de</a>
       <a href="tel:+494012345678">+49 40 123 456 78</a>
       <!-- TODO: echten Instagram-Namen eintragen -->
       <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
@@ -782,7 +782,7 @@
 
   // Formular öffnet das E-Mail-Programm mit vorausgefüllter Nachricht (funktioniert ohne Server).
   // TODO: Empfängeradresse anpassen, oder später durch einen Formular-Dienst wie Formspree ersetzen.
-  const CONTACT_EMAIL = 'hallo@invisuell-studio.de';
+  const CONTACT_EMAIL = 'info@invisuell-kontakt.de';
   document.getElementById('contactForm').addEventListener('submit', (e)=>{
     e.preventDefault();
     const v = (n) => e.target.elements[n].value.trim();
